@@ -1,0 +1,284 @@
+:root {
+  --bg: #1b1c1f;
+  --case: #2a2b2f;
+  --key-top: #f2eee0;
+  --key-bottom: #ddd6c0;
+  --mod-top: #d9d2bb;
+  --mod-bottom: #c5bda4;
+  --key-text: #23211d;
+  --page-top: #e4e6ea;
+  --page-bottom: #c3c7ce;
+  /* Height of the header strip. app.js measures the real value; this is only a fallback. */
+  --top-inset: 52px;
+  color-scheme: dark;
+}
+
+[hidden] { display: none !important; }
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: #eee;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  overscroll-behavior: none;
+}
+
+#app {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Small overlays along the top: Menu on the left, title centered, status on the right. */
+.hud {
+  position: absolute;
+  top: 6px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 30%;
+}
+
+.hud-left { left: 6px; justify-content: flex-start; }
+.hud-center { left: 50%; transform: translateX(-50%); max-width: 40%; justify-content: center; }
+.hud-right { right: 6px; justify-content: flex-end; }
+
+.hud .title, .hud .status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: rgba(20, 21, 24, 0.7);
+  white-space: nowrap;
+}
+
+/* Home screen: the CouchKeys name sits left and larger. Profile titles stay centered. */
+body.home .hud-center { left: 6px; transform: none; max-width: 60%; justify-content: flex-start; }
+body.home .title { font-size: 38.5px; }
+
+/* Logo sits before the home title, at the same height as the 38.5px text, with a tight gap. Hidden on profile and keyboard screens. */
+.brand-logo { display: none; flex: none; }
+body.home .hud-center { gap: 2px; }
+body.home .brand-logo { display: block; height: 38.5px; width: calc(38.5px * 1000 / 620); }
+
+.hud .title {
+  min-width: 0;
+  max-width: 100%;
+  font-weight: 600;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hud .status { font-size: 12px; color: rgba(238, 238, 238, 0.7); text-align: right; }
+
+.hud button, .tile {
+  font: inherit;
+  color: #eee;
+  background: #2c2e33;
+  border: 1px solid #4a4d55;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.hud button { font-size: 14px; min-height: 32px; padding: 4px 12px; }
+
+.view { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+
+.note { margin: 0; padding: 4px 16px; font-size: 14px; opacity: 0.8; flex: none; }
+
+/* Keeps the first line of selector text clear of the title overlay. */
+#games-note { padding-top: var(--top-inset); }
+
+/* Keyboard and profile views start below the header strip, so nothing can sit under Menu, title or status. */
+.view.framed { padding-top: var(--top-inset); }
+
+/* Pairing: the code screen the iPad shows until the PC authorizes it */
+.pair-card {
+  width: min(420px, calc(100% - 32px));
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  background: var(--case);
+  border: 1px solid #3a3d44;
+  border-radius: 16px;
+}
+.pair-card h2 { margin: 0; font-size: 20px; }
+.pair-card p { margin: 0; font-size: 14px; opacity: 0.8; line-height: 1.4; }
+.pair-card input {
+  font: inherit;
+  font-size: 16px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #4a4d55;
+  background: #15161a;
+  color: #eee;
+}
+#pair-code {
+  font-family: Consolas, ui-monospace, monospace;
+  font-size: 28px;
+  letter-spacing: 0.3em;
+  text-align: center;
+}
+.pair-card button {
+  font: inherit;
+  font-size: 16px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 10px;
+  background: #2f6fe0;
+  color: #fff;
+  cursor: pointer;
+}
+.pair-card button:disabled { opacity: 0.5; }
+.pair-error { min-height: 1.2em; color: #ff8a80; }
+
+/* Game selector */
+.tiles {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  align-content: start;
+  gap: 12px;
+  padding: 12px 16px 24px;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 104px;
+  padding: 16px;
+  text-align: left;
+}
+
+.tile:active { background: #37496a; }
+.tile .name { font-size: 20px; font-weight: 600; }
+.tile .desc { font-size: 14px; opacity: 0.75; }
+.tile .ver { font-size: 12px; opacity: 0.5; margin-top: auto; }
+
+/* Keyboard */
+.stage { flex: 1; min-height: 0; position: relative; }
+
+.case {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--case);
+  border-radius: calc(var(--sx) * 0.4);
+  box-shadow: inset 0 2px 0 #3c3e44, 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.key {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  left: calc(var(--x) * var(--sx) + var(--gap));
+  top: calc(var(--y) * var(--sy) + var(--gap));
+  width: calc(var(--w) * var(--sx) - 2 * var(--gap));
+  height: calc(var(--h) * var(--sy) - 2 * var(--gap));
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: calc(var(--sx) * 0.12);
+  background: linear-gradient(var(--key-top), var(--key-bottom));
+  box-shadow: 0 calc(var(--sx) * 0.07) 0 #8f8771;
+  color: var(--key-text);
+  font: 600 calc(var(--sx) * 0.28) / 1 system-ui, -apple-system, "Segoe UI", sans-serif;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.key.mod { background: linear-gradient(var(--mod-top), var(--mod-bottom)); }
+
+.key .alt {
+  position: absolute;
+  top: calc(var(--sx) * 0.06);
+  left: calc(var(--sx) * 0.1);
+  font-size: calc(var(--sx) * 0.2);
+  font-weight: 500;
+  opacity: 0.7;
+}
+
+.key.down,
+.key.latched {
+  background: linear-gradient(#5b9bff, #2f6fe0);
+  color: #fff;
+  box-shadow: 0 1px 0 #1d4fa8;
+}
+
+/* Game profiles. The canvas fills the whole stage; controls are placed by their normalized bounds. Text scales with cqh. */
+.canvas {
+  position: absolute;
+  inset: 0;
+  container-type: size;
+  background: #111316;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.control {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 0.6cqh;
+  box-sizing: border-box;
+  border: 0;
+  border-radius: 1.2cqh;
+  font: 600 3.2cqh/1.1 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #23211d;
+  text-align: center;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.control.button,
+.control.slider {
+  background: linear-gradient(var(--key-top), var(--key-bottom));
+  box-shadow: 0 0.5cqh 0 #8f8771;
+}
+
+/* Page links are light grey so they read differently from action buttons. */
+.control.pageLink {
+  background: linear-gradient(var(--page-top), var(--page-bottom));
+  box-shadow: 0 0.5cqh 0 #7d8189;
+}
+
+.control.slider { border-radius: 2cqh; }
+
+.control.label {
+  background: none;
+  color: #eee;
+  font-weight: 500;
+}
+
+.control.static { background: none; color: #eee; }
+
+.control.down {
+  background: linear-gradient(#5b9bff, #2f6fe0);
+  color: #fff;
+  box-shadow: 0 0.2cqh 0 #1d4fa8;
+}
+
+.control.disabled { opacity: 0.3; }

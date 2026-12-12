@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://couchkeys.app/schemas/game-profile-1.0.schema.json",
+  "title": "CouchKeys game profile 1.0",
+  "description": "A game.json control profile. Geometry is normalized to the page (0..1). Keys use KeyboardEvent.code names (physical key locations), the same names the Host accepts. Profiles may contain extra properties; unknown properties are preserved by the Designer and ignored by the Host.",
+  "type": "object",
+  "required": ["schemaVersion", "id", "name", "version", "defaultPageId", "display", "pages"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "id": { "type": "string", "minLength": 1, "maxLength": 80, "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "description": { "type": "string", "maxLength": 1000 },
+    "version": { "type": "string", "minLength": 1, "maxLength": 40 },
+    "icon": { "type": "string", "maxLength": 260 },
+    "defaultPageId": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "display": { "$ref": "#/$defs/display" },
+    "target": { "$ref": "#/$defs/target" },
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": { "$ref": "#/$defs/page" }
+    }
+  },
+  "$defs": {
+    "display": {
+      "type": "object",
+      "required": ["orientation", "referenceWidth", "referenceHeight"],
+      "properties": {
+        "orientation": { "enum": ["landscape", "portrait"] },
+        "referenceWidth": { "type": "integer", "minimum": 320, "maximum": 2048 },
+        "referenceHeight": { "type": "integer", "minimum": 320, "maximum": 2048 }
+      }
+    },
+    "target": {
+      "type": "object",
+      "properties": {
+        "processNames": { "type": "array", "items": { "type": "string", "maxLength": 260 }, "maxItems": 16 },
+        "windowTitleContains": { "type": "array", "items": { "type": "string", "maxLength": 260 }, "maxItems": 16 }
+      }
+    },
+    "page": {
+      "type": "object",
+      "required": ["id", "name", "controls"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "accentColor": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "controls": {
+          "type": "array",
+          "maxItems": 256,
+          "items": { "$ref": "#/$defs/control" }
+        }
+      }
+    },
+    "control": {
+      "type": "object",
+      "required": ["id", "type", "bounds"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "type": { "enum": ["button", "label", "pageLink", "slider"] },
+        "label": { "type": "string", "maxLength": 120 },
+        "helpText": { "type": "string", "maxLength": 500 },
+        "accessibleLabel": { "type": "string", "maxLength": 200 },
+        "enabled": { "type": "boolean" },
+        "targetPageId": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "style": {
+          "type": "object",
+          "properties": {
+            "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+            "variant": { "enum": ["default", "primary", "danger", "modifier"] }
+          }
+        },
+        "bounds": { "$ref": "#/$defs/bounds" },
+        "action": { "$ref": "#/$defs/action" }
+      }
+    },
+    "bounds": {
+      "type": "object",
+      "required": ["x", "y", "width", "height"],
+      "properties": {
+        "x": { "type": "number", "minimum": 0, "maximum": 1 },
+        "y": { "type": "number", "minimum": 0, "maximum": 1 },
+        "width": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "height": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 }
+      }
+    },
+    "action": {
+      "oneOf": [
+        { "$ref": "#/$defs/keyAction" },
+        { "$ref": "#/$defs/keyChordAction" },
+        { "$ref": "#/$defs/macroAction" },
+        { "$ref": "#/$defs/pageNavigationAction" },
+        { "$ref": "#/$defs/relativeSliderAction" }
+      ]
+    },
+    "key": {
+      "type": "object",
+      "required": ["mode", "code"],
+      "properties": {
+        "mode": { "const": "physicalKey" },
+        "code": { "$ref": "#/$defs/keyCode" }
+      }
+    },
+    "keyCode": {
+      "enum": [
+        "Escape", "Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9", "Digit0",
+        "Minus", "Equal", "Backspace", "Tab", "KeyQ", "KeyW", "KeyE", "KeyR", "KeyT", "KeyY", "KeyU", "KeyI", "KeyO", "KeyP",
+        "BracketLeft", "BracketRight", "Enter", "ControlLeft", "KeyA", "KeyS", "KeyD", "KeyF", "KeyG", "KeyH", "KeyJ", "KeyK", "KeyL",
+        "Semicolon", "Quote", "Backquote", "ShiftLeft", "Backslash", "KeyZ", "KeyX", "KeyC", "KeyV", "KeyB", "KeyN", "KeyM",
+        "Comma", "Period", "Slash", "ShiftRight", "NumpadMultiply", "AltLeft", "Space", "CapsLock",
+        "F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11", "F12",
+        "NumLock", "ScrollLock", "Numpad7", "Numpad8", "Numpad9", "NumpadSubtract", "Numpad4", "Numpad5", "Numpad6", "NumpadAdd",
+        "Numpad1", "Numpad2", "Numpad3", "Numpad0", "NumpadDecimal", "NumpadEnter", "ControlRight", "NumpadDivide", "PrintScreen",
+        "AltRight", "Home", "ArrowUp", "PageUp", "ArrowLeft", "ArrowRight", "End", "ArrowDown", "PageDown", "Insert", "Delete",
+        "MetaLeft", "MetaRight", "ContextMenu"
+      ]
+    },
+    "modifierCode": {
+      "enum": ["ControlLeft", "ControlRight", "ShiftLeft", "ShiftRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight"]
+    },
+    "keyAction": {
+      "type": "object",
+      "required": ["type", "key", "behavior"],
+      "properties": {
+        "type": { "const": "key" },
+        "key": { "$ref": "#/$defs/key" },
+        "behavior": { "enum": ["tap", "hold", "repeat", "toggle"] },
+        "repeat": {
+          "type": "object",
+          "required": ["initialDelayMs", "intervalMs"],
+          "properties": {
+            "initialDelayMs": { "type": "integer", "minimum": 0, "maximum": 5000 },
+            "intervalMs": { "type": "integer", "minimum": 10, "maximum": 5000 }
+          }
+        }
+      },
+      "if": { "properties": { "behavior": { "const": "repeat" } }, "required": ["behavior"] },
+      "then": { "required": ["repeat"] }
+    },
+    "keyChordAction": {
+      "type": "object",
+      "required": ["type", "modifiers", "key", "behavior"],
+      "properties": {
+        "type": { "const": "keyChord" },
+        "modifiers": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/modifierCode" }
+        },
+        "key": { "$ref": "#/$defs/key" },
+        "behavior": { "enum": ["tap", "hold"] }
+      }
+    },
+    "macroAction": {
+      "type": "object",
+      "required": ["type", "steps"],
+      "properties": {
+        "type": { "const": "macro" },
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 128,
+          "items": {
+            "type": "object",
+            "required": ["op"],
+            "properties": {
+              "op": { "enum": ["down", "up", "delay"] },
+              "key": { "$ref": "#/$defs/key" },
+              "ms": { "type": "integer", "minimum": 0, "maximum": 10000 }
+            }
+          }
+        }
+      }
+    },
+    "pageNavigationAction": {
+      "type": "object",
+      "required": ["type", "pageId"],
+      "properties": {
+        "type": { "const": "pageNavigation" },
+        "pageId": { "type": "string", "minLength": 1, "maxLength": 80 }
+      }
+    },
+    "relativeSliderAction": {
+      "type": "object",
+      "required": ["type", "decreaseKey", "increaseKey", "pixelsPerPulse"],
+      "properties": {
+        "type": { "const": "relativeSlider" },
+        "decreaseKey": { "$ref": "#/$defs/key" },
+        "increaseKey": { "$ref": "#/$defs/key" },
+        "pixelsPerPulse": { "type": "number", "exclusiveMinimum": 0, "maximum": 1000 }
+      }
+    }
+  }
+}

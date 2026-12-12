@@ -1,0 +1,2098 @@
+{
+  "defaultPageId": "view",
+  "display": {
+    "orientation": "landscape",
+    "referenceHeight": 1024,
+    "referenceWidth": 1280
+  },
+  "id": "tie-fighter",
+  "name": "Star Wars: TIE Fighter",
+  "pages": [
+    {
+      "controls": [
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.02,
+            "y": 0.02
+          },
+          "id": "view-tab-view",
+          "label": "VIEW",
+          "targetPageId": "view",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.185,
+            "y": 0.02
+          },
+          "id": "view-tab-propulsion",
+          "label": "PROPULSION",
+          "targetPageId": "propulsion",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.35,
+            "y": 0.02
+          },
+          "id": "view-tab-shields",
+          "label": "SHIELDS / WEAPONS",
+          "targetPageId": "shields",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.515,
+            "y": 0.02
+          },
+          "id": "view-tab-targeting",
+          "label": "TARGETING",
+          "targetPageId": "targeting",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.68,
+            "y": 0.02
+          },
+          "id": "view-tab-wingmen",
+          "label": "WINGMEN",
+          "targetPageId": "wingmen",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.845,
+            "y": 0.02
+          },
+          "id": "view-tab-game",
+          "label": "GAME",
+          "targetPageId": "game",
+          "type": "pageLink"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Numpad7",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1775,
+            "width": 0.1613,
+            "x": 0.026,
+            "y": 0.156
+          },
+          "id": "view-0",
+          "label": "10 O'CLOCK",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Numpad8",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1775,
+            "width": 0.1613,
+            "x": 0.2073,
+            "y": 0.156
+          },
+          "id": "view-1",
+          "label": "FORWARD",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Numpad9",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1775,
+            "width": 0.1613,
+            "x": 0.3886,
+            "y": 0.156
+          },
+          "id": "view-2",
+          "label": "2 O'CLOCK",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Numpad4",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1775,
+            "width": 0.1613,
+            "x": 0.026,
+            "y": 0.3535
+          },
+          "id": "view-3",
+          "label": "9 O'CLOCK",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Numpad5",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1775,
+            "width": 0.1613,
+            "x": 0.2073,
+            "y": 0.3535
+          },
+          "id": "view-4",
+          "label": "STRAIGHT UP",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Numpad6",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1775,
+            "width": 0.1613,
+            "x": 0.3886,
+            "y": 0.3535
+          },
+          "id": "view-5",
+          "label": "3 O'CLOCK",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Numpad1",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1775,
+            "width": 0.1613,
+            "x": 0.026,
+            "y": 0.551
+          },
+          "id": "view-6",
+          "label": "7 O'CLOCK",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Numpad2",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1775,
+            "width": 0.1613,
+            "x": 0.2073,
+            "y": 0.551
+          },
+          "id": "view-7",
+          "label": "REAR VIEW",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Numpad3",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1775,
+            "width": 0.1613,
+            "x": 0.3886,
+            "y": 0.551
+          },
+          "id": "view-8",
+          "label": "5 O'CLOCK",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Numpad0",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1775,
+            "width": 0.1613,
+            "x": 0.026,
+            "y": 0.7485
+          },
+          "id": "view-9",
+          "label": "WING LEVEL / 45 DEG",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Period",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1775,
+            "width": 0.1613,
+            "x": 0.2093,
+            "y": 0.7485
+          },
+          "id": "view-10",
+          "label": "COCKPIT ON / OFF",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F2",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.154,
+            "width": 0.188,
+            "x": 0.586,
+            "y": 0.156
+          },
+          "id": "view-11",
+          "label": "WARHEAD VIEW",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F3",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.154,
+            "width": 0.188,
+            "x": 0.586,
+            "y": 0.322
+          },
+          "id": "view-12",
+          "label": "EXTERNAL CAMERA",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F4",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.154,
+            "width": 0.188,
+            "x": 0.586,
+            "y": 0.488
+          },
+          "id": "view-13",
+          "label": "REPOSITION CAMERA",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F1",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.154,
+            "width": 0.188,
+            "x": 0.586,
+            "y": 0.654
+          },
+          "id": "view-14",
+          "label": "BACK TO COCKPIT",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyM",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.2,
+            "width": 0.178,
+            "x": 0.796,
+            "y": 0.156
+          },
+          "id": "view-15",
+          "label": "MAP",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyC",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.2,
+            "width": 0.178,
+            "x": 0.796,
+            "y": 0.3865
+          },
+          "id": "view-16",
+          "label": "CAMERA ON / OFF",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyV",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.2,
+            "width": 0.178,
+            "x": 0.796,
+            "y": 0.617
+          },
+          "id": "view-17",
+          "label": "VIEW RECORDING",
+          "type": "button"
+        }
+      ],
+      "id": "view",
+      "name": "VIEW"
+    },
+    {
+      "controls": [
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.02,
+            "y": 0.02
+          },
+          "id": "propulsion-tab-view",
+          "label": "VIEW",
+          "targetPageId": "view",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.185,
+            "y": 0.02
+          },
+          "id": "propulsion-tab-propulsion",
+          "label": "PROPULSION",
+          "targetPageId": "propulsion",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.35,
+            "y": 0.02
+          },
+          "id": "propulsion-tab-shields",
+          "label": "SHIELDS / WEAPONS",
+          "targetPageId": "shields",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.515,
+            "y": 0.02
+          },
+          "id": "propulsion-tab-targeting",
+          "label": "TARGETING",
+          "targetPageId": "targeting",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.68,
+            "y": 0.02
+          },
+          "id": "propulsion-tab-wingmen",
+          "label": "WINGMEN",
+          "targetPageId": "wingmen",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.845,
+            "y": 0.02
+          },
+          "id": "propulsion-tab-game",
+          "label": "GAME",
+          "targetPageId": "game",
+          "type": "pageLink"
+        },
+        {
+          "action": {
+            "behavior": "repeat",
+            "key": {
+              "code": "NumpadSubtract",
+              "mode": "physicalKey"
+            },
+            "repeat": {
+              "initialDelayMs": 500,
+              "intervalMs": 50
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.36,
+            "width": 0.47,
+            "x": 0.02,
+            "y": 0.16
+          },
+          "id": "throttle-down",
+          "label": "- THROTTLE",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "repeat",
+            "key": {
+              "code": "NumpadAdd",
+              "mode": "physicalKey"
+            },
+            "repeat": {
+              "initialDelayMs": 500,
+              "intervalMs": 50
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.36,
+            "width": 0.47,
+            "x": 0.51,
+            "y": 0.16
+          },
+          "id": "throttle-up",
+          "label": "+ THROTTLE",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Backslash",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.2,
+            "width": 0.225,
+            "x": 0.02,
+            "y": 0.56
+          },
+          "id": "zero",
+          "label": "ZERO",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "BracketLeft",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.2,
+            "width": 0.225,
+            "x": 0.265,
+            "y": 0.56
+          },
+          "id": "one-third",
+          "label": "1/3",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "BracketRight",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.2,
+            "width": 0.225,
+            "x": 0.51,
+            "y": 0.56
+          },
+          "id": "two-thirds",
+          "label": "2/3",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Backspace",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.2,
+            "width": 0.225,
+            "x": 0.755,
+            "y": 0.56
+          },
+          "id": "full",
+          "label": "FULL",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Enter",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.16,
+            "width": 0.47,
+            "x": 0.02,
+            "y": 0.8
+          },
+          "id": "match-target",
+          "label": "MATCH TARGET",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyH",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.16,
+            "width": 0.47,
+            "x": 0.51,
+            "y": 0.8
+          },
+          "id": "hyperdrive",
+          "label": "HYPERDRIVE",
+          "type": "button"
+        }
+      ],
+      "id": "propulsion",
+      "name": "PROPULSION"
+    },
+    {
+      "controls": [
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.02,
+            "y": 0.02
+          },
+          "id": "shields-tab-view",
+          "label": "VIEW",
+          "targetPageId": "view",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.185,
+            "y": 0.02
+          },
+          "id": "shields-tab-propulsion",
+          "label": "PROPULSION",
+          "targetPageId": "propulsion",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.35,
+            "y": 0.02
+          },
+          "id": "shields-tab-shields",
+          "label": "SHIELDS / WEAPONS",
+          "targetPageId": "shields",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.515,
+            "y": 0.02
+          },
+          "id": "shields-tab-targeting",
+          "label": "TARGETING",
+          "targetPageId": "targeting",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.68,
+            "y": 0.02
+          },
+          "id": "shields-tab-wingmen",
+          "label": "WINGMEN",
+          "targetPageId": "wingmen",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.845,
+            "y": 0.02
+          },
+          "id": "shields-tab-game",
+          "label": "GAME",
+          "targetPageId": "game",
+          "type": "pageLink"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F9",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.3,
+            "width": 0.2053,
+            "x": 0.026,
+            "y": 0.156
+          },
+          "id": "shields-0",
+          "label": "LASER RECHARGE",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F10",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.3,
+            "width": 0.2053,
+            "x": 0.2513,
+            "y": 0.156
+          },
+          "id": "shields-1",
+          "label": "SHIELD RECHARGE",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F8",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.3,
+            "width": 0.2053,
+            "x": 0.4767,
+            "y": 0.156
+          },
+          "id": "shields-2",
+          "label": "BEAM RECHARGE",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F9",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.49,
+            "width": 0.318,
+            "x": 0.026,
+            "y": 0.486
+          },
+          "id": "shields-3",
+          "label": "SHIELDS TO LASERS",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F10",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.49,
+            "width": 0.318,
+            "x": 0.364,
+            "y": 0.486
+          },
+          "id": "shields-4",
+          "label": "LASERS TO SHIELDS",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyS",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.19,
+            "width": 0.272,
+            "x": 0.702,
+            "y": 0.156
+          },
+          "id": "weapons-0",
+          "label": "SHIELD CONFIG",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyW",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.19,
+            "width": 0.272,
+            "x": 0.702,
+            "y": 0.366
+          },
+          "id": "weapons-1",
+          "label": "NEXT WEAPON",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyX",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.19,
+            "width": 0.272,
+            "x": 0.702,
+            "y": 0.576
+          },
+          "id": "weapons-2",
+          "label": "FIRING CONFIG",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyB",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.19,
+            "width": 0.272,
+            "x": 0.702,
+            "y": 0.786
+          },
+          "id": "weapons-3",
+          "label": "BEAM ON / OFF",
+          "type": "button"
+        }
+      ],
+      "id": "shields",
+      "name": "SHIELDS / WEAPONS"
+    },
+    {
+      "controls": [
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.02,
+            "y": 0.02
+          },
+          "id": "targeting-tab-view",
+          "label": "VIEW",
+          "targetPageId": "view",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.185,
+            "y": 0.02
+          },
+          "id": "targeting-tab-propulsion",
+          "label": "PROPULSION",
+          "targetPageId": "propulsion",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.35,
+            "y": 0.02
+          },
+          "id": "targeting-tab-shields",
+          "label": "SHIELDS / WEAPONS",
+          "targetPageId": "shields",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.515,
+            "y": 0.02
+          },
+          "id": "targeting-tab-targeting",
+          "label": "TARGETING",
+          "targetPageId": "targeting",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.68,
+            "y": 0.02
+          },
+          "id": "targeting-tab-wingmen",
+          "label": "WINGMEN",
+          "targetPageId": "wingmen",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.845,
+            "y": 0.02
+          },
+          "id": "targeting-tab-game",
+          "label": "GAME",
+          "targetPageId": "game",
+          "type": "pageLink"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyT",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1547,
+            "width": 0.218,
+            "x": 0.026,
+            "y": 0.156
+          },
+          "id": "targeting-0",
+          "label": "NEXT TARGET",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyY",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1547,
+            "width": 0.218,
+            "x": 0.256,
+            "y": 0.156
+          },
+          "id": "targeting-1",
+          "label": "PREV TARGET",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyU",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1547,
+            "width": 0.218,
+            "x": 0.026,
+            "y": 0.3223
+          },
+          "id": "targeting-2",
+          "label": "NEWEST CRAFT",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyR",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1547,
+            "width": 0.218,
+            "x": 0.256,
+            "y": 0.3223
+          },
+          "id": "targeting-3",
+          "label": "CLOSEST FIGHTER / MINE",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyE",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1547,
+            "width": 0.218,
+            "x": 0.026,
+            "y": 0.4883
+          },
+          "id": "targeting-4",
+          "label": "NEAREST ATTACKER",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyA",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1547,
+            "width": 0.218,
+            "x": 0.256,
+            "y": 0.4883
+          },
+          "id": "targeting-5",
+          "label": "ATTACKER OF TARGET",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyI",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1547,
+            "width": 0.448,
+            "x": 0.526,
+            "y": 0.156
+          },
+          "id": "targeting-6",
+          "label": "COMPONENT DISPLAY",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Comma",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1547,
+            "width": 0.218,
+            "x": 0.526,
+            "y": 0.3223
+          },
+          "id": "targeting-7",
+          "label": "NEXT COMPONENT",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Period",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1547,
+            "width": 0.218,
+            "x": 0.756,
+            "y": 0.3223
+          },
+          "id": "targeting-8",
+          "label": "PREV COMPONENT",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Space",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.1547,
+            "width": 0.448,
+            "x": 0.526,
+            "y": 0.4883
+          },
+          "id": "targeting-9",
+          "label": "CONFIRM CRITICAL ORDERS",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F5",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.133,
+            "width": 0.3027,
+            "x": 0.026,
+            "y": 0.696
+          },
+          "id": "targeting-10",
+          "label": "STORE 1",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F6",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.133,
+            "width": 0.3027,
+            "x": 0.3487,
+            "y": 0.696
+          },
+          "id": "targeting-11",
+          "label": "STORE 2",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F7",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.133,
+            "width": 0.3027,
+            "x": 0.6713,
+            "y": 0.696
+          },
+          "id": "targeting-12",
+          "label": "STORE 3",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F5",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.133,
+            "width": 0.3027,
+            "x": 0.026,
+            "y": 0.841
+          },
+          "id": "targeting-13",
+          "label": "PRESET 1",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F6",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.133,
+            "width": 0.3027,
+            "x": 0.3487,
+            "y": 0.841
+          },
+          "id": "targeting-14",
+          "label": "PRESET 2",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "F7",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.133,
+            "width": 0.3027,
+            "x": 0.6713,
+            "y": 0.841
+          },
+          "id": "targeting-15",
+          "label": "PRESET 3",
+          "type": "button"
+        }
+      ],
+      "id": "targeting",
+      "name": "TARGETING"
+    },
+    {
+      "controls": [
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.02,
+            "y": 0.02
+          },
+          "id": "wingmen-tab-view",
+          "label": "VIEW",
+          "targetPageId": "view",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.185,
+            "y": 0.02
+          },
+          "id": "wingmen-tab-propulsion",
+          "label": "PROPULSION",
+          "targetPageId": "propulsion",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.35,
+            "y": 0.02
+          },
+          "id": "wingmen-tab-shields",
+          "label": "SHIELDS / WEAPONS",
+          "targetPageId": "shields",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.515,
+            "y": 0.02
+          },
+          "id": "wingmen-tab-targeting",
+          "label": "TARGETING",
+          "targetPageId": "targeting",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.68,
+            "y": 0.02
+          },
+          "id": "wingmen-tab-wingmen",
+          "label": "WINGMEN",
+          "targetPageId": "wingmen",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.845,
+            "y": 0.02
+          },
+          "id": "wingmen-tab-game",
+          "label": "GAME",
+          "targetPageId": "game",
+          "type": "pageLink"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyZ",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.2593,
+            "width": 0.2,
+            "x": 0.026,
+            "y": 0.156
+          },
+          "id": "wingmen-0",
+          "label": "COMMAND MENU",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyA",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.2593,
+            "width": 0.2,
+            "x": 0.246,
+            "y": 0.156
+          },
+          "id": "wingmen-1",
+          "label": "ASSIGN TARGET",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyB",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.2593,
+            "width": 0.2,
+            "x": 0.466,
+            "y": 0.156
+          },
+          "id": "wingmen-2",
+          "label": "RE-SUPPLY / BOARD",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyC",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.2593,
+            "width": 0.2,
+            "x": 0.026,
+            "y": 0.4353
+          },
+          "id": "wingmen-3",
+          "label": "COVER ME",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyE",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.2593,
+            "width": 0.2,
+            "x": 0.246,
+            "y": 0.4353
+          },
+          "id": "wingmen-4",
+          "label": "EVASIVE ACTION",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyG",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.2593,
+            "width": 0.2,
+            "x": 0.466,
+            "y": 0.4353
+          },
+          "id": "wingmen-5",
+          "label": "CONTINUE MISSION",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyH",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.2593,
+            "width": 0.2,
+            "x": 0.026,
+            "y": 0.7146
+          },
+          "id": "wingmen-6",
+          "label": "HEAD HOME",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyI",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.2593,
+            "width": 0.2,
+            "x": 0.246,
+            "y": 0.7146
+          },
+          "id": "wingmen-7",
+          "label": "IGNORE TARGET",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyR",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.2593,
+            "width": 0.2,
+            "x": 0.466,
+            "y": 0.7146
+          },
+          "id": "wingmen-8",
+          "label": "REPORT IN",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyS",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.4,
+            "width": 0.288,
+            "x": 0.686,
+            "y": 0.156
+          },
+          "id": "wingmen-9",
+          "label": "REINFORCEMENTS",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyW",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "ShiftLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.4,
+            "width": 0.288,
+            "x": 0.686,
+            "y": 0.576
+          },
+          "id": "wingmen-10",
+          "label": "STOP AND WAIT",
+          "type": "button"
+        }
+      ],
+      "id": "wingmen",
+      "name": "WINGMEN"
+    },
+    {
+      "controls": [
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.02,
+            "y": 0.02
+          },
+          "id": "game-tab-view",
+          "label": "VIEW",
+          "targetPageId": "view",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.185,
+            "y": 0.02
+          },
+          "id": "game-tab-propulsion",
+          "label": "PROPULSION",
+          "targetPageId": "propulsion",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.35,
+            "y": 0.02
+          },
+          "id": "game-tab-shields",
+          "label": "SHIELDS / WEAPONS",
+          "targetPageId": "shields",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.515,
+            "y": 0.02
+          },
+          "id": "game-tab-targeting",
+          "label": "TARGETING",
+          "targetPageId": "targeting",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.68,
+            "y": 0.02
+          },
+          "id": "game-tab-wingmen",
+          "label": "WINGMEN",
+          "targetPageId": "wingmen",
+          "type": "pageLink"
+        },
+        {
+          "bounds": {
+            "height": 0.11,
+            "width": 0.155,
+            "x": 0.845,
+            "y": 0.02
+          },
+          "id": "game-tab-game",
+          "label": "GAME",
+          "targetPageId": "game",
+          "type": "pageLink"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyQ",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.026,
+            "y": 0.156
+          },
+          "id": "game-0",
+          "label": "QUIT / ABORT",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Space",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.026,
+            "y": 0.324
+          },
+          "id": "game-1",
+          "label": "SKIP INTRO",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyP",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.026,
+            "y": 0.492
+          },
+          "id": "game-2",
+          "label": "PAUSE",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Escape",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.026,
+            "y": 0.66
+          },
+          "id": "game-3",
+          "label": "FLIGHT OPTIONS / BACK",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyG",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.026,
+            "y": 0.828
+          },
+          "id": "game-4",
+          "label": "MISSION GOALS",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyL",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.268,
+            "y": 0.156
+          },
+          "id": "game-5",
+          "label": "MESSAGE LOG",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyD",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.268,
+            "y": 0.324
+          },
+          "id": "game-6",
+          "label": "DAMAGE ASSESSMENT",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyK",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.268,
+            "y": 0.492
+          },
+          "id": "game-7",
+          "label": "KEYBOARD REFERENCE",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyZ",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.268,
+            "y": 0.66
+          },
+          "id": "game-8",
+          "label": "THREAT DISPLAY",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "ArrowLeft",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.51,
+            "y": 0.156
+          },
+          "id": "game-9",
+          "label": "PREV SYSTEM",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "ArrowRight",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.51,
+            "y": 0.324
+          },
+          "id": "game-10",
+          "label": "NEXT SYSTEM",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "Enter",
+              "mode": "physicalKey"
+            },
+            "type": "key"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.51,
+            "y": 0.492
+          },
+          "id": "game-11",
+          "label": "TOGGLE OPTION",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyE",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "AltLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.51,
+            "y": 0.66
+          },
+          "id": "game-12",
+          "label": "EJECT",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyT",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "AltLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.51,
+            "y": 0.828
+          },
+          "id": "game-13",
+          "label": "TIME ACCEL",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyC",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "AltLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.752,
+            "y": 0.156
+          },
+          "id": "game-14",
+          "label": "CALIBRATE JOYSTICK",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyV",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "AltLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.752,
+            "y": 0.324
+          },
+          "id": "game-15",
+          "label": "VERSION",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyD",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "AltLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.752,
+            "y": 0.492
+          },
+          "id": "game-16",
+          "label": "DETAIL LEVEL",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyM",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "AltLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.752,
+            "y": 0.66
+          },
+          "id": "game-17",
+          "label": "MUSIC",
+          "type": "button"
+        },
+        {
+          "action": {
+            "behavior": "tap",
+            "key": {
+              "code": "KeyS",
+              "mode": "physicalKey"
+            },
+            "modifiers": [
+              "AltLeft"
+            ],
+            "type": "keyChord"
+          },
+          "bounds": {
+            "height": 0.148,
+            "width": 0.222,
+            "x": 0.752,
+            "y": 0.828
+          },
+          "id": "game-18",
+          "label": "SOUND",
+          "type": "button"
+        }
+      ],
+      "id": "game",
+      "name": "GAME"
+    }
+  ],
+  "schemaVersion": "1.0",
+  "version": "1.0.0"
+}

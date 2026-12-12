@@ -1,0 +1,298 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="backCushionGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3BB2EE" />
+      <stop offset="100%" stop-color="#299EE1" />
+    </linearGradient>
+
+    <linearGradient id="seatTopGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#30A4E6" />
+      <stop offset="40%" stop-color="#58C7F9" />
+      <stop offset="100%" stop-color="#45B8F2" />
+    </linearGradient>
+
+    <linearGradient id="sofaBodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E90DD" />
+      <stop offset="85%" stop-color="#1A88D6" />
+      <stop offset="100%" stop-color="#2396E2" />
+    </linearGradient>
+
+    <linearGradient id="armTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#42B5EF" />
+      <stop offset="100%" stop-color="#60CEFA" />
+    </linearGradient>
+
+    <linearGradient id="legGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C87E55" />
+      <stop offset="50%" stop-color="#DF956B" />
+      <stop offset="100%" stop-color="#BD724B" />
+    </linearGradient>
+
+    <linearGradient id="setSquareFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD13B" />
+      <stop offset="100%" stop-color="#FBC024" />
+    </linearGradient>
+
+    <linearGradient id="rulerFace" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDCB3A" />
+      <stop offset="100%" stop-color="#FAB822" />
+    </linearGradient>
+
+    <linearGradient id="pencilWood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7C998" />
+      <stop offset="100%" stop-color="#DCA36C" />
+    </linearGradient>
+  </defs>
+
+  
+  <g id="sofa-legs">
+    
+    <path d="M 128 712 L 169 715 L 165 765 C 164 776, 136 776, 134 765 Z" fill="url(#legGrad)" />
+    
+    <path d="M 128 712 L 169 715 L 167 738 C 154 742, 139 740, 131 735 Z" fill="#9E5B38" opacity="0.55" />
+
+    
+    <path d="M 831 715 L 872 712 L 866 765 C 864 776, 836 776, 835 765 Z" fill="url(#legGrad)" />
+    
+    <path d="M 831 715 L 872 712 L 869 735 C 861 740, 846 742, 833 738 Z" fill="#9E5B38" opacity="0.55" />
+  </g>
+
+  
+  <g id="sofa-backrest">
+    
+    <path d="M 176 498 
+             C 162 415, 160 315, 168 272 
+             C 173 245, 190 237, 225 232 
+             C 295 224, 385 224, 455 232 
+             C 482 236, 496 248, 500 268 
+             L 500 495 Z" fill="url(#backCushionGrad)" />
+    
+    
+    <path d="M 188 242 C 255 227, 415 227, 478 242 C 420 232, 250 232, 188 242 Z" fill="#70D4FC" opacity="0.7" />
+
+    
+    <path d="M 500 268 
+             C 504 248, 518 236, 545 232 
+             C 615 224, 705 224, 775 232 
+             C 810 237, 827 245, 832 272 
+             C 840 315, 838 415, 824 498 
+             L 500 495 Z" fill="url(#backCushionGrad)" />
+
+    
+    <path d="M 522 242 C 585 227, 745 227, 812 242 C 750 232, 580 232, 522 242 Z" fill="#70D4FC" opacity="0.7" />
+
+    
+    <path d="M 491 275 Q 500 265 509 275 L 511 495 L 489 495 Z" fill="#1C8AD6" opacity="0.65" />
+    <path d="M 498 272 L 502 272 L 502 495 L 498 495 Z" fill="#146EB4" opacity="0.7" />
+  </g>
+
+  
+  <g id="inner-arms">
+    
+    <path d="M 105 415 L 166 392 L 178 495 L 112 548 Z" fill="#1878C2" />
+    <path d="M 105 415 L 166 392 L 168 408 L 107 432 Z" fill="#1365A8" opacity="0.5" />
+
+    
+    <path d="M 895 415 L 834 392 L 822 495 L 888 548 Z" fill="#1878C2" />
+    <path d="M 895 415 L 834 392 L 832 408 L 893 432 Z" fill="#1365A8" opacity="0.5" />
+  </g>
+
+  
+  <g id="seat-section">
+    
+    <path d="M 110 552 
+             C 125 518, 160 492, 195 488 
+             C 340 482, 660 482, 805 488 
+             C 840 492, 875 518, 890 552 
+             Z" fill="url(#seatTopGrad)" />
+
+    
+    <path d="M 176 490 Q 500 482 824 490 Q 500 494 176 490 Z" fill="#1575BE" opacity="0.55" />
+
+    
+    <path d="M 38 430 
+             C 38 395, 58 386, 92 392 
+             C 106 396, 111 412, 112 445 
+             L 114 548 
+             C 135 538, 185 538, 250 538 
+             L 750 538 
+             C 815 538, 865 538, 886 548 
+             L 888 445 
+             C 889 412, 894 396, 908 392 
+             C 942 386, 962 395, 962 430 
+             C 962 495, 958 585, 952 630 
+             C 943 692, 900 722, 830 723 
+             L 170 723 
+             C 100 722, 57 692, 48 630 
+             C 42 585, 38 495, 38 430 Z" fill="url(#sofaBodyGrad)" />
+
+    
+    <path d="M 488 538 C 495 546, 498 556, 500 564 C 502 556, 505 546, 512 538 Z" fill="#5AC8FA" />
+    <path d="M 493 538 C 497 545, 499 553, 500 559 C 501 553, 503 545, 507 538 Z" fill="#2396E2" opacity="0.45" />
+
+    
+    <path d="M 46 398 
+             C 62 382, 118 378, 165 380 
+             L 166 398 
+             L 111 422 
+             C 105 402, 72 392, 46 398 Z" fill="url(#armTopGrad)" />
+
+    
+    <path d="M 954 398 
+             C 938 382, 882 378, 835 380 
+             L 834 398 
+             L 889 422 
+             C 895 402, 928 392, 954 398 Z" fill="url(#armTopGrad)" />
+
+    
+    <path d="M 112 632 
+             C 118 652, 145 654, 210 654 
+             L 465 654 
+             C 486 654, 495 642, 500 624 
+             C 505 642, 514 654, 535 654 
+             L 790 654 
+             C 855 654, 882 652, 888 632 
+             C 886 668, 862 678, 800 678 
+             L 200 678 
+             C 138 678, 114 668, 112 632 Z" fill="#146EB8" />
+
+    
+    <path d="M 135 716 Q 500 722 865 716 Q 500 726 135 716 Z" fill="#46B8F2" opacity="0.45" />
+  </g>
+
+  
+  <g id="object-shadows" opacity="0.32">
+    
+    <path d="M 222 325 L 242 531 L 452 505 L 448 512 L 236 537 L 216 330 Z" fill="#0F5C9E" />
+    
+    <polygon points="348,543 386,589 697,503 695,495 388,578 351,538" fill="#0F5C9E" />
+    
+    <polygon points="569,561 592,576 785,510 783,501 605,563" fill="#0F5C9E" />
+  </g>
+
+  
+  <g id="set-square">
+    
+    <path d="M 220 321 
+             C 220 318, 224 316, 228 318 
+             L 451 498 
+             C 454 501, 452 506, 447 507 
+             L 246 528 
+             C 240 529, 237 526, 236 520 
+             L 220 321 Z" fill="#D48B0C" />
+
+    
+    <path fill-rule="evenodd" d="
+      M 226 320 
+      C 226 317, 230 316, 233 318 
+      L 451 496 
+      C 454 499, 452 504, 447 505 
+      L 251 526 
+      C 246 527, 243 524, 242 519 
+      L 226 320 Z
+      M 272 397 
+      L 280 482 
+      L 365 473 
+      Z" fill="url(#setSquareFace)" />
+
+    
+    
+    <polygon points="272,397 281,404 288,475 280,482" fill="#D89210" />
+    
+    <polygon points="280,482 288,475 355,468 365,473" fill="#FDE073" />
+
+    
+    <path d="M 228 320 L 244 521 L 448 501" fill="none" stroke="#FFE680" stroke-width="1.5" opacity="0.8" />
+
+    
+    <g stroke="#9A6108" stroke-width="3.2" stroke-linecap="round">
+      
+      <line x1="230" y1="354" x2="250" y2="352" />
+      <line x1="233" y1="392" x2="254" y2="390" />
+      <line x1="236" y1="430" x2="257" y2="428" />
+      <line x1="239" y1="468" x2="260" y2="466" />
+      <line x1="242" y1="506" x2="263" y2="504" />
+
+      
+      <line x1="229" y1="335" x2="241" y2="334" />
+      <line x1="232" y1="373" x2="244" y2="372" />
+      <line x1="235" y1="411" x2="247" y2="410" />
+      <line x1="238" y1="449" x2="250" y2="448" />
+      <line x1="241" y1="487" x2="253" y2="486" />
+    </g>
+  </g>
+
+  
+  <g id="straight-ruler">
+    
+    <polygon points="350,538 389,576 697,494 696,487 389,567 351,532" fill="#D2890C" />
+    
+    <polygon points="350,538 389,576 389,567 351,532" fill="#B97507" />
+
+    
+    <polygon points="351,532 661,462 696,487 389,567" fill="url(#rulerFace)" />
+
+    
+    <polyline points="352,532 661,463 695,487" fill="none" stroke="#FFE57F" stroke-width="1.3" opacity="0.8" />
+
+    
+    <g stroke="#965D07" stroke-width="3" stroke-linecap="round">
+      
+      <line x1="371" y1="528" x2="383" y2="539" />
+      <line x1="392" y1="523" x2="401" y2="531" />
+      <line x1="413" y1="518" x2="425" y2="529" />
+      <line x1="434" y1="513" x2="443" y2="521" />
+      <line x1="455" y1="509" x2="467" y2="520" />
+      <line x1="476" y1="504" x2="485" y2="512" />
+      <line x1="497" y1="499" x2="509" y2="510" />
+      <line x1="518" y1="494" x2="527" y2="502" />
+      <line x1="539" y1="490" x2="551" y2="501" />
+      <line x1="560" y1="485" x2="569" y2="493" />
+      <line x1="581" y1="480" x2="593" y2="491" />
+      <line x1="602" y1="475" x2="611" y2="483" />
+      <line x1="623" y1="471" x2="635" y2="482" />
+      <line x1="644" y1="466" x2="653" y2="474" />
+    </g>
+  </g>
+
+  
+  <g id="pencil">
+    
+    <polygon points="569,561 603,544 607,561" fill="url(#pencilWood)" />
+    
+    <polygon points="569,561 606,553 607,561" fill="#C98D57" />
+
+    
+    <polygon points="569,561 581,555 583,561" fill="#2A2E35" />
+    <polygon points="569,561 582,558 583,561" fill="#181B20" />
+
+    
+    
+    <polygon points="603,544 758,487 761,493 605,550" fill="#FFD338" />
+    
+    <polygon points="605,550 761,493 764,499 606,556" fill="#F59B1A" />
+    
+    <polygon points="606,556 764,499 766,505 607,561" fill="#E3492B" />
+
+    
+    <polygon points="758,487 768,483 776,501 766,505" fill="#DCE3EA" />
+    <polygon points="762,496 772,492 776,501 766,505" fill="#B5C0CC" />
+    
+    <line x1="761" y1="486" x2="769" y2="504" stroke="#9AA6B4" stroke-width="1.3" />
+    <line x1="765" y1="484" x2="773" y2="502" stroke="#9AA6B4" stroke-width="1.3" />
+
+    
+    <path d="M 768 483 
+             L 779 479 
+             C 786 477, 793 493, 786 497 
+             L 776 501 Z" fill="#F46669" />
+    
+    <path d="M 772 492 
+             L 788 486 
+             C 790 491, 789 496, 786 497 
+             L 776 501 Z" fill="#D94B4E" />
+    
+    <path d="M 770 485 L 780 481" stroke="#FF9496" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+</svg>
