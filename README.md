@@ -1,8 +1,10 @@
 # CouchKeys
 
-![CouchKeys](docs/couchkeyslogo.svg)
+<img width="400" height="218" alt="1" src="https://github.com/user-attachments/assets/b4a0ed7a-1159-4697-9767-89163d5c7792" />
 
 CouchKeys is a local-first companion control system for PC gaming. Build a touchscreen control panel for a game on one Windows PC, copy it to your gaming PC, open it on an iPad, and tap a control. The game receives the configured keyboard action.
+
+<img width="1150" height="864" alt="example" src="https://github.com/user-attachments/assets/107c8dc6-afde-4310-8aad-1ab4157c2f7e" />
 
 It is not an emulator, a game launcher, a gamepad driver, a game-state reader, or an anti-cheat bypass. It needs no account, cloud service, or internet connection.
 
