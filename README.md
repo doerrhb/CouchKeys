@@ -6,8 +6,6 @@ CouchKeys is a local-first companion control system for PC gaming. Build a touch
 
 <img width="1150" height="864" alt="example" src="https://github.com/user-attachments/assets/107c8dc6-afde-4310-8aad-1ab4157c2f7e" />
 
-It is not an emulator, a game launcher, a gamepad driver, a game-state reader, or an anti-cheat bypass. It needs no account, cloud service, or internet connection.
-
 > **Security:** the iPad must be paired once with a code shown on the gaming PC before it can use the dashboard. The Host accepts requests only from private LAN addresses (and this PC), and refuses everything else. Traffic is plain HTTP on your LAN, with no TLS, so use a network you trust. See [Pairing an iPad](#pairing-an-ipad) and [Known limitations](#known-limitations).
 
 ## Contents
