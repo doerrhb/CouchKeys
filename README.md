@@ -45,7 +45,7 @@ iPad Safari  --HTTP GET /  and  WebSocket /ws-->  CouchKeys Host (PC2)
 CouchKeys Host  --SendInput (scan codes)-->  focused game window (PC2)
 ```
 
-The Designer and the Host are separate executables, but they ship in one installer (`CouchKeys-1.0.0-Setup.exe`) and install into the same folder. This departs from the specification, which describes them as separate installation roles. A profile is a portable folder of JSON that you can copy, back up, or edit by hand.
+The Designer and the Host are separate executables, but they ship in one installer (`CouchKeys-1.0.0-Setup.exe`) and install into the same folder. A profile is a portable folder of JSON that you can copy, back up, or edit by hand.
 
 ## Status
 
